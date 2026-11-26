@@ -28,8 +28,8 @@ Then open http://localhost:8080 in a desktop browser. Any static server for `gam
 
 | Input | Does |
 | --- | --- |
-| W / S | Increase / decrease throttle |
-| Arrow Up / Arrow Down | Pitch down / pitch up |
+| W / S | Increase / decrease throttle; hold W to take off |
+| Arrow Up / Arrow Down | Pitch down / pitch up; pitch up at speed to lift off |
 | Arrow Left / Arrow Right | Roll left / roll right |
 | A / D | Yaw left / right |
 | Hold mouse and move | Gentle steering |
