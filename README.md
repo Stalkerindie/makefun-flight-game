@@ -10,11 +10,11 @@ The view is a chase camera with the aircraft always in frame. The instrument pan
 
 ## What is in the game
 
-- **Complete flight loop** — title/start, takeoff-ready approach, five ordered rings, score and timer, landing evaluation, crash/game-over, pause, and restart.
-- **Recognisable terrain** — coast water, patchwork fields, roads, trees, villages, mountain ridges, clouds, and a marked runway with threshold stripes and approach lights.
-- **Readable instruments** — HUD altitude/speed/heading, artificial horizon, throttle bar, vertical-speed readout, objective arrow, minimap, and compass.
+- **Complete flight loop** — title/start, takeoff, five ordered rings with perfect-centre bonuses, stall/terrain warnings, final approach, landing evaluation, crash/game-over, pause, and restart.
+- **Recognisable terrain** — coast water, a winding river, patchwork fields, trees, villages, hangars, a control tower, mountain ridges with snow caps, layered clouds, and a marked runway with threshold stripes, PAPI lights, and approach lights.
+- **Readable instruments** — HUD altitude/speed/heading, artificial horizon, lit speed/altitude dials, throttle bar, vertical-speed readout, objective bearing arrow, minimap, and compass strip.
 - **Keyboard and mouse control** — pitch, roll, yaw, throttle, brake/boost, pause, restart, and optional mouse steering while the pointer is held.
-- **Deterministic screenshot scenes** — `?shot=start|play|end&seed=N` renders repeatable start, ring-flight, and landed scenes and sets `window.__shotReady` when the frame is ready.
+- **Deterministic screenshot scenes** — `?shot=start|play|approach|end&seed=N` renders repeatable start, ring-flight, final-approach, and landed scenes and sets `window.__shotReady` when the frame is ready.
 
 ## Run it
 
@@ -41,4 +41,4 @@ Then open http://localhost:8080 in a desktop browser. Any static server for `gam
 
 ## Entry layout
 
-`game/index.html` is the playable static game. `main.ts` stages `game/` and `screenshots/` into the output directory and writes `dossier.json` through `vendor/makefun-game.ts`. `shots.json` names the three deterministic screenshot scenes used for the entry renders.
+`game/index.html` is the playable static game. `main.ts` stages `game/` and `screenshots/` into the output directory and writes `dossier.json` through `vendor/makefun-game.ts`. `shots.json` names the four deterministic screenshot scenes used for the entry renders.
