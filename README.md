@@ -11,6 +11,7 @@ The view is a chase camera with the aircraft always in frame. The instrument pan
 ## What is in the game
 
 - **Complete flight loop** — title/start, takeoff, five ordered rings with perfect-centre bonuses, stall/terrain warnings, final approach, landing evaluation, crash/game-over, pause, and restart.
+- **Fuel and airframe decisions** — fuel burns with throttle and boost, an empty tank forces a glide home, and airframe damage builds from overspeed, clipped rings, and hard landings; heavy damage dulls the controls, costs landing score, and 100% ends the flight.
 - **Recognisable terrain** — coast water, a winding river, patchwork fields, trees, villages, hangars, a control tower, mountain ridges with snow caps, layered clouds, and a marked runway with threshold stripes, PAPI lights, and approach lights.
 - **Readable instruments** — HUD altitude/speed/heading, artificial horizon, lit speed/altitude dials, throttle bar, vertical-speed readout, objective bearing arrow, minimap, and compass strip.
 - **Keyboard and mouse control** — pitch, roll, yaw, throttle, brake/boost, pause, restart, and optional mouse steering while the pointer is held.
@@ -41,4 +42,4 @@ Then open http://localhost:8080 in a desktop browser. Any static server for `gam
 
 ## Entry layout
 
-`game/index.html` is the playable static game. `main.ts` stages `game/` and `screenshots/` into the output directory and writes `dossier.json` through `vendor/makefun-game.ts`. `shots.json` names the four deterministic screenshot scenes used for the entry renders.
+`game/index.html` loads the playable static game: `game/style.css` for the page shell, `game/world.js` for the seeded world and projection helpers, `game/flight.js` for input/physics/fuel/damage, `game/render.js` for terrain/HUD drawing, and `game/main.js` for the frame loop and input wiring. `main.ts` stages `game/` and `screenshots/` into the output directory and writes `dossier.json` through `vendor/makefun-game.ts`. `shots.json` names the four deterministic screenshot scenes used for the entry renders.
